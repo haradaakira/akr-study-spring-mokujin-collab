@@ -1,4 +1,4 @@
-# Mokujin Project
+# Mokujin Project Collab
 
 ## Concept:
 Mokujin /ˈmoʊ.kuː.dʒɪn/ (木人, “wooden man”) is a personal study project created to deepen knowledge of Java and Spring Boot through practical examples.
